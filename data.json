@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "updated_at": "2026-12-19",
  "note": "좌표는 지역(시/군/구) 중심 좌표 기준 근사 위치입니다.",
  "categories": {
@@ -2990,8 +2990,8 @@
  "news": [
   {
    "date": "2026-12-19",
-   "title": "앱 개편: 연구·지도·뉴스 3탭, 논문 132편과 기회 공고 34건 수록",
-   "body": "하단 탭이 연구/지도/뉴스로 바뀌었어요. 지도 상단에서 분류·지역 필터를 고르고, 지도 아래 '목록으로 보기'로 전체 목록을 볼 수 있습니다. 연구 탭에는 리스트업된 연구실·기관·기업의 최근 5개년 논문 132편을, 뉴스 탭 안 '기회'에는 채용·인턴·학부연구생·대학원생 모집 등 현재 공고 34건을 실었어요. 뉴스 탭 왼쪽 상단 새로고침 버튼을 누르면 즉시 조사·업로드를 요청할 수 있고, 자동 업데이트는 매주 월·수·금 오후 6시에 이뤄집니다.",
+   "title": "앱 개편: 연구·지도·뉴스 3탭, 논문 175편과 기회 공고 34건 수록",
+   "body": "하단 탭이 연구/지도/뉴스로 바뀌었어요. 지도 상단에서 분류·지역 필터를 고르고, 지도 아래 '목록으로 보기'로 전체 목록을 볼 수 있습니다. 연구 탭에는 리스트업된 연구실·기관·기업의 최근 5개년 논문 175편을, 뉴스 탭 안 '기회'에는 채용·인턴·학부연구생·대학원생 모집 등 현재 공고 34건을 실었어요. 뉴스 탭 왼쪽 상단 새로고침 버튼을 누르면 즉시 조사·업로드를 요청할 수 있고, 자동 업데이트는 매주 월·수·금 오후 6시에 이뤄집니다.",
    "url": ""
   },
   {
@@ -3120,6 +3120,17 @@
    "category": "D"
   },
   {
+   "title": "Nano/Micro-Engineered Hydrogel Carriers for Sustainable Agriculture: Bridging Structural Form to Field Performance",
+   "authors": "Yeonseo Kim, Seyeong Heo, Minhyeok Noh, Hojin Wang, Yu-Jin Kim, Eun Sang Jung, Dae Youn Hwang, Woochan Kim, Jangho Kim, Sunho Park",
+   "lab": "박선호·NABE Lab",
+   "institution": "부산대학교",
+   "year": 2026,
+   "venue": "Advanced Sustainable Systems",
+   "url": "https://doi.org/10.1002/adsu.202501659",
+   "summary": "지속 가능한 농업을 위한 나노/마이크로 하이드로겔 담체의 구조와 현장 성능을 리뷰",
+   "category": "C"
+  },
+  {
    "title": "Scene-graph-grounded vision–language reasoning to action for autonomous multipurpose agricultural robots",
    "authors": "Yonghyun Park, Changjo Kim, Gangmin Kim, Hyoung Il Son",
    "lab": "박용현",
@@ -3140,6 +3151,28 @@
    "url": "https://v.daum.net/v/20261103185508862",
    "summary": "수출딸기 농가 3곳 실증과 재배·환경 데이터 기반 AI 고도화로 보급형 모델을 개발한다.",
    "category": "E"
+  },
+  {
+   "title": "스마트팜 데이터베이스 시스템 운영·개발",
+   "authors": "안주연, 김혜형, 전현경, 이슬기, 심상연, 이지영, 김진영",
+   "lab": "김혜형·안주연 등",
+   "institution": "경기도농업기술원",
+   "year": 2026,
+   "venue": "경기도농업기술원 시험연구보고서",
+   "url": "https://nongup.gg.go.kr/data/107267?c_pid=130103",
+   "summary": "스마트팜 환경·생육·제어 데이터를 통합 수집·분석하는 빅데이터 플랫폼을 구축",
+   "category": "E"
+  },
+  {
+   "title": "온도구배하우스를 이용한 기후변화 대응 작물 연구 동향 및 전망",
+   "authors": "고재형, 양원용, 박종숙, 권택, 이준우, 박경섭, 안세웅",
+   "lab": "이준우",
+   "institution": "전북대학교",
+   "year": 2026,
+   "venue": "생물환경조절학회지",
+   "url": "https://doi.org/10.12791/KSBEC.2026.35.2.077",
+   "summary": "온도구배하우스 기반 기후변화 대응 작물 연구의 동향과 전망을 정리",
+   "category": "A"
   },
   {
    "title": "이산화탄소농도와 온실내부온도가 완숙토마토 ‘데프니스’ 생산량에 미치는 영향",
@@ -3175,6 +3208,17 @@
    "category": "B"
   },
   {
+   "title": "AI 하이브리드 모델을 이용한 자율주행 트랙터의 추적 정확도 평가",
+   "authors": "임류갑, 김은국, 이준호",
+   "lab": "임류갑",
+   "institution": "국립순천대학교",
+   "year": 2025,
+   "venue": "2025 한국산학기술학회 추계 학술발표논문집",
+   "url": "https://kais99.org/jkais/springNfall2/papers/2025/fall/poster/2025_autumn_185.pdf",
+   "summary": "AI 하이브리드 모델로 자율주행 트랙터의 추적 정확도를 평가",
+   "category": "B"
+  },
+  {
    "title": "Adequate Irrigation Amount per Application Is Required to Secure Uniform Water Management in Drip Irrigation Systems",
    "authors": "Sooeon Lee, Lynne Seymour, Jongyun Kim",
    "lab": "김종윤·식물환경제어공학",
@@ -3195,6 +3239,17 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12277213/",
    "summary": "내생 ABA가 조절하는 탄소·수분 흐름을 통합해 블루베리 과실 생장을 예측하는 과정 기반 모델을 개발했다.",
    "category": "A"
+  },
+  {
+   "title": "Artificial Intelligence-Based Anomaly Detection Technology for Equipment Condition Monitoring in Smart Farms",
+   "authors": "Hyeon-O Choe, Meong-Hun Lee",
+   "lab": "이명훈",
+   "institution": "국립순천대학교",
+   "year": 2025,
+   "venue": "Applied Sciences",
+   "url": "https://doi.org/10.3390/app152312843",
+   "summary": "스마트팜 장비 상태 모니터링을 위한 AI 기반 이상 탐지 기술을 제안",
+   "category": "C"
   },
   {
    "title": "Attention-LSTM 기반 우수 온실 제어 전략 모방을 통한 딸기 온실 환경의 자동 제어",
@@ -3230,6 +3285,28 @@
    "category": "B"
   },
   {
+   "title": "Enhanced production of novel bioactive metabolites in mung bean (Vigna radiata (L.) R. Wilczek) plants induced by signal molecule ethylene in a vertical farm",
+   "authors": "Du Yong Cho, Se Hyeon Jeon, Mu Yeun Jang, Eun Jeong Ko, Jin Hwan Lee, Kye Man Cho 외",
+   "lab": "이진환·천연기능성물질연구실",
+   "institution": "동아대학교",
+   "year": 2025,
+   "venue": "Industrial Crops and Products",
+   "url": "https://doi.org/10.1016/j.indcrop.2025.121382",
+   "summary": "수직농장에서 에틸렌 처리로 녹두 잎의 기능성 대사산물 함량을 크게 증가시킴을 확인",
+   "category": "D"
+  },
+  {
+   "title": "Enhancement of apple defect identification with semantic segmentation and label-efficient data generation",
+   "authors": "Jiwon Ryu, Sang-Yeon Kim, Chang-Hyup Lee, Gyumin Kim, Harin Jang, Tae-Hyeong Kim, Suk-Ju Hong, Geon-Hee Kim, Ghiseok Kim",
+   "lab": "김기석·농산가공 및 생체물성공학 연구실",
+   "institution": "서울대학교",
+   "year": 2025,
+   "venue": "Engineering Applications of Artificial Intelligence",
+   "url": "https://doi.org/10.1016/j.engappai.2025.112679",
+   "summary": "시맨틱 세그멘테이션과 라벨 효율적 데이터 생성으로 사과 결함 식별 성능을 향상",
+   "category": "C"
+  },
+  {
    "title": "ICT 온실 활용 풋고추 수경재배 시 실생묘와 접목묘의 일사량 기반 급액량 설정",
    "authors": "김명석, 김지호, 장지혜, 안민실, 이준구",
    "lab": "이준구",
@@ -3252,6 +3329,17 @@
    "category": "C"
   },
   {
+   "title": "Learning hidden relationship between environment and control variables for direct control of automated greenhouse using Transformer-based model",
+   "authors": "Junseo Lee, Seongil Im, Jae-Seung Jeong, Taek Sung Lee, Soo Hyun Park, Changhwan Shin, Hyunsu Ju, Hyung-Jun Kim",
+   "lab": "박수현 센터장·스마트팜융합연구센터",
+   "institution": "한국과학기술연구원(KIST)",
+   "year": 2025,
+   "venue": "Computers and Electronics in Agriculture",
+   "url": "https://doi.org/10.1016/j.compag.2025.110335",
+   "summary": "Transformer 기반 모델(Trans-Farmer)로 온실 환경-제어 변수 관계를 학습해 직접 제어를 수행",
+   "category": "E"
+  },
+  {
    "title": "MYB74 transcription factor guides de novo specification of epidermal cells in the abscission zone of Arabidopsis",
    "authors": "Xiaohong Wen, Chan Woong Lee, Seonghwan Kim, Jae-Ung Hwang, Yoon Ha Choi, Soon-Ki Han, Eunmin Lee, Taek-Han Yoon, Dong Gon Cha, Seulbee Lee, Heejeong Son, Jiwon Son, Su Hyun Jung, Jiyoun Lee, Heejin Lim, Huize Chen, Jong Kyoung Kim, June M Kwak",
    "lab": "곽준명",
@@ -3261,6 +3349,17 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/40181105/",
    "summary": "전사인자 MYB74가 애기장대 탈리대에서 표피세포의 신규 분화를 이끎을 밝혔다.",
    "category": "D"
+  },
+  {
+   "title": "Optimal Air Temperature for Producing High-Quality Grafted Watermelon Seedlings in a Plant Factory System",
+   "authors": "Young Je Kim, Se Hun Ju, Eun Ji Kim, Hyunseung Hwang, Haeyoung Na",
+   "lab": "황현승",
+   "institution": "국립경국대학교",
+   "year": 2025,
+   "venue": "Journal of Bio-Environment Control",
+   "url": "https://doi.org/10.12791/KSBEC.2025.34.4.393",
+   "summary": "식물공장에서 고품질 접목 수박묘 생산에 적합한 기온(28°C)을 제시",
+   "category": "A"
   },
   {
    "title": "Photophysiological Characteristics of Tomato Grown under a Greenhouse According to Seasonal Changes",
@@ -3283,6 +3382,17 @@
    "url": "https://doi.org/10.7235/hort.20250050",
    "summary": "기초 접합조건의 불확실성을 고려해 단동 농업용 온실의 구조 신뢰성을 분석했다.",
    "category": "C"
+  },
+  {
+   "title": "Responses of Photosynthetic Activity in Flag Leaves and Spikes as well as Seed Development of Wheat (Triticum aestivum L.) to Artificial Shading",
+   "authors": "Kieun Song, Sesil Hong, Sangin Shim",
+   "lab": "심상인·우주농업연구센터장",
+   "institution": "경상국립대학교",
+   "year": 2025,
+   "venue": "Agronomy",
+   "url": "https://doi.org/10.3390/agronomy15112577",
+   "summary": "밀 지엽·이삭 차광이 광합성 활성과 종자 발달에 미치는 영향을 분석",
+   "category": "B"
   },
   {
    "title": "TiO2 및 Al2O3 나노입자가 포함된 PDMS 필름의 복사냉각 성능 비교",
@@ -3316,6 +3426,17 @@
    "url": "https://doi.org/10.1109/LRA.2025.3629964",
    "summary": "장면그래프 기반 시각 이해로 농업로봇의 수확·전정·적과 작업계획과 양팔 사용 여부를 결정했다.",
    "category": "C"
+  },
+  {
+   "title": "‘스마트팜 혁신밸리’와 청년농업인의 지원정책 - 경북 상주시 사례를 중심으로 -",
+   "authors": "남윤철",
+   "lab": "상주 혁신밸리",
+   "institution": "스마트팜 혁신밸리",
+   "year": 2025,
+   "venue": "한국농촌건축학회논문집",
+   "url": "https://doi.org/10.14577/kirua.2025.27.2.1",
+   "summary": "경북 상주 스마트팜 혁신밸리의 시설과 청년농업인 지원정책을 분석",
+   "category": "E"
   },
   {
    "title": "건물 에너지 시뮬레이션을 이용한 자연환기 온실의 환기 및 작물 모델링에 따른 내부환경 예측 성능 평가",
@@ -3406,6 +3527,28 @@
    "category": "E"
   },
   {
+   "title": "산화구리 나노 프라이밍 처리에 따른 고추 종자 발아율 분석",
+   "authors": "장하은, 엄예은, 김린우, 권혁, 김보환, 양준열, 신동호, 이용호, 홍선희, 김욱",
+   "lab": "김욱",
+   "institution": "고려대학교",
+   "year": 2025,
+   "venue": "한국원예학회 학술발표요지",
+   "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12453665",
+   "summary": "산화구리 나노 프라이밍 처리가 고추 종자 발아율에 미치는 영향을 분석",
+   "category": "D"
+  },
+  {
+   "title": "세 손가락 로봇 매니퓰레이터 임피던스 제어를 통한 변형 가능 물체 파지",
+   "authors": "김송우, 정호진, 윤한얼",
+   "lab": "윤한얼·뉴로로보틱스 연구실",
+   "institution": "연세대학교",
+   "year": 2025,
+   "venue": "한국지능시스템학회논문지",
+   "url": "https://dbpia.co.kr/journal/articleDetail?nodeId=NODE12272749",
+   "summary": "세 손가락 로봇 매니퓰레이터의 임피던스 제어로 변형 가능 물체를 파지",
+   "category": "C"
+  },
+  {
    "title": "수직농장에서 음이온 처리를 통한 왜성 토마토의 생식생장 반응",
    "authors": "염문선, 전혜원, 오명민",
    "lab": "염문선",
@@ -3461,6 +3604,28 @@
    "category": "A"
   },
   {
+   "title": "인공광형 수직농장 조건에서 딥러닝 기반 수경재배 딸기(Fragaria spp.) 병해충 분석",
+   "authors": "허정욱, 백정현, 김태현",
+   "lab": "허정욱 과장·스마트팜개발과",
+   "institution": "농촌진흥청",
+   "year": 2025,
+   "venue": "한국환경농학회지",
+   "url": "https://doi.org/10.5338/KJEA.2025.44.43",
+   "summary": "인공광형 수직농장에서 딥러닝으로 수경재배 딸기 병해충을 분석",
+   "category": "E"
+  },
+  {
+   "title": "자율주행 모빌리티의 입력 결합 오차 동역학 모델 기반 시스템 파라미터 독립 적응형 경로 추종 제어 알고리즘",
+   "authors": "라한별, 정준호, 오광석",
+   "lab": "오광석",
+   "institution": "한경국립대학교",
+   "year": 2025,
+   "venue": "자동차안전학회지",
+   "url": "https://doi.org/10.22680/kasa2025.17.1.019",
+   "summary": "입력 결합 오차 동역학 모델 기반 자율주행 모빌리티 경로 추종 제어를 제안",
+   "category": "B"
+  },
+  {
    "title": "전남농기원, 수직농장 활용 딸기 연중 생산 기술 개발 박차",
    "authors": "김주혜",
    "lab": "원예연구소·수직농업 연구센터",
@@ -3472,6 +3637,17 @@
    "category": "E"
   },
   {
+   "title": "지속 가능한 에너지 생성을 위한 탄성체 응용 발전 메커니즘 연구",
+   "authors": "임상호, 강태환",
+   "lab": "강태환",
+   "institution": "국립공주대학교",
+   "year": 2025,
+   "venue": "Industry Promotion Research",
+   "url": "https://doi.org/10.21186/IPR.2025.10.3.131",
+   "summary": "탄성체를 응용한 지속 가능한 에너지 생성 메커니즘을 연구",
+   "category": "B"
+  },
+  {
    "title": "차세대 컨테이너형 실내 수직농장 융합기술 개발 및 사업화",
    "authors": "엔씽",
    "lab": "수직농장 설계·구축·운영",
@@ -3481,6 +3657,17 @@
    "url": "https://www.data.go.kr/data/15140576/fileData.do",
    "summary": "차세대 컨테이너형 수직농장 기술과 생산-유통 통합 사업모델, UAE PoC 성과를 제시했다.",
    "category": "F"
+  },
+  {
+   "title": "충남 스마트팜 오이 수익성 창충 영농관리모델 개발",
+   "authors": "박종원, 전경은, 이희경, 함수상, 강태환",
+   "lab": "강태환",
+   "institution": "국립공주대학교",
+   "year": 2025,
+   "venue": "한국원예학회 학술발표요지",
+   "url": "https://dbpia.co.kr/journal/articleDetail?nodeId=NODE12453901",
+   "summary": "충남 스마트팜 오이의 수익성 향상을 위한 영농관리모델을 개발",
+   "category": "B"
   },
   {
    "title": "충남 오이 스마트팜 경제성 및 인식도 분석",
@@ -3503,6 +3690,28 @@
    "url": "https://high.dbpia.co.kr/journal/articleDetail?nodeId=NODE12081264",
    "summary": "컨테이너형 수직농장에서 10일 만에 이앙 가능한 벼 묘를 확보하고 저광도·무양액 조건의 경제성을 확인했다.",
    "category": "A"
+  },
+  {
+   "title": "토마토 적과 엔드이펙터 개발을 위한 기초 연구",
+   "authors": "김만중, 김경철, 이기범, 김유현, 홍영기",
+   "lab": "농업로봇과",
+   "institution": "농촌진흥청",
+   "year": 2025,
+   "venue": "2025 한국산학기술학회 추계 학술발표논문집",
+   "url": "https://kais99.org/jkais/springNfall2/papers/2025/fall/poster/2025_autumn_203.pdf",
+   "summary": "토마토 적과용 엔드이펙터 개발을 위한 기초 연구",
+   "category": "E"
+  },
+  {
+   "title": "트랙터와 땅속작물 수확기의 정보 연결 필요 항목 도출 연구",
+   "authors": "손진관, 정다혜, 박옥란, 강현수, 윤민우, 신묵정, 임준성, 차보라, 임류갑",
+   "lab": "임류갑",
+   "institution": "국립순천대학교",
+   "year": 2025,
+   "venue": "Journal of Practical Agriculture and Fisheries Research",
+   "url": "https://doi.org/10.23097/JPAF:2025.27(4).164",
+   "summary": "트랙터와 땅속작물 수확기 간 정보 연결에 필요한 항목을 도출",
+   "category": "B"
   },
   {
    "title": "풍속 및 적설심의 예측을 통한 비닐온실 비선형 구조해석",
@@ -3536,6 +3745,28 @@
    "url": "https://doi.org/10.3389/fpls.2024.1360050",
    "summary": "국내 육성 딸기 품종의 휘발성유기화합물 122종을 분석해 과실 풍미 개선 방향을 제시했다.",
    "category": "A"
+  },
+  {
+   "title": "Antioxidant activities and silymarin content of Silybum marianum using different extraction methods",
+   "authors": "Juree Kim, Seok Hee Han, Nan Kyung Kim, Gia Han Tran, Jeehyoung Shim, Joong Hyoun Chin, Ji Hyun Kim, Sanghyun Lee",
+   "lab": "이상현",
+   "institution": "중앙대학교",
+   "year": 2024,
+   "venue": "Journal of Applied Biological Chemistry",
+   "url": "https://doi.org/10.3839/jabc.2024.055",
+   "summary": "밀크시슬 부위·추출법별 실리마린 함량과 항산화 활성을 비교한 연구",
+   "category": "A"
+  },
+  {
+   "title": "CAFRI-Arabidopsis: An Intuitive Web-Based Functional Redundancy Inspector in Arabidopsis",
+   "authors": "Woo-Jong Hong, H. Moon, C. Shin, Ki-Hong Jung",
+   "lab": "홍우종",
+   "institution": "경희대학교",
+   "year": 2024,
+   "venue": "Journal of Plant Biology",
+   "url": "https://doi.org/10.1007/s12374-024-09421-z",
+   "summary": "애기장대 유전자의 기능적 중복성을 탐색하는 웹 기반 도구를 개발",
+   "category": "C"
   },
   {
    "title": "Comparative Study on Simulated Outdoor Navigation for Agricultural Robots",
@@ -3604,6 +3835,17 @@
    "category": "C"
   },
   {
+   "title": "Effect of a Directional Electromagnetic Field on the Early Stages of Plant (Raphanus sativus and Saccharum officinarum) Growth",
+   "authors": "Jeong Wook Jo, Sung Woo Yang, Gyu Won Lee, Jae Hun Kim, Ye Jin Kim, Yong-Keun Choi, Kwang Jin Kim, Hyeong-Seok Lee, Sung Won Bang, Hyung Joo Kim",
+   "lab": "김형주",
+   "institution": "건국대학교",
+   "year": 2024,
+   "venue": "Horticulturae",
+   "url": "https://doi.org/10.3390/horticulturae10090973",
+   "summary": "방향성 전자기장이 무·사탕수수 초기 생장과 뿌리 증식을 촉진함을 확인한 '전자비료' 연구",
+   "category": "C"
+  },
+  {
    "title": "Effect of clutch control to improve launch quality for a power shuttle tractor during launching",
    "authors": "Da-Vin Ahn, Kyeong-Dae Kim, Kyu-Jeong Choi, Jin Woong Lee, Jeong-Gil Kim, Jihun Yu, Heung-Sub Kim, Jaho Seo, Young-Jun Park",
    "lab": "박영준·모빌리티 파워트레인 및 토양기계시스템 연구실",
@@ -3635,6 +3877,17 @@
    "url": "https://phdkim.net/board/free/student-recruiting/196",
    "summary": "카리킨과 스트리고락톤 신호가 환경에 적응해 식물 광형태형성을 재편함을 정리했다.",
    "category": "D"
+  },
+  {
+   "title": "FRESH: Fusion-Based 3D Apple Recognition via Estimating Stem Direction Heading",
+   "authors": "Geonhwa Son, Seunghyeon Lee, Yukyung Choi",
+   "lab": "최유경·Robotics and Computer Vision Lab",
+   "institution": "세종대학교",
+   "year": 2024,
+   "venue": "Agriculture",
+   "url": "https://doi.org/10.3390/agriculture14122161",
+   "summary": "줄기 방향 추정을 결합한 융합 기반 3D 사과 인식 프레임워크를 제안",
+   "category": "C"
   },
   {
    "title": "Fast and stable pedicel detection for robust visual servoing to harvest shaking fruits",
@@ -3700,6 +3953,17 @@
    "venue": "Biosensors and Bioelectronics",
    "url": "https://doi.org/10.1016/j.bios.2024.116579",
    "summary": "VIS-NIR과 생체임피던스를 융합해 머신러닝으로 바질의 가뭄·고염·냉해 스트레스를 분류했다.",
+   "category": "C"
+  },
+  {
+   "title": "Micro/nanoengineered agricultural by-products for biomedical and environmental applications",
+   "authors": "Sunho Park, Harshita Sharma, Mahpara Safdar, Jeongryun Lee, Woochan Kim 외",
+   "lab": "박선호·NABE Lab",
+   "institution": "부산대학교",
+   "year": 2024,
+   "venue": "Environmental Research",
+   "url": "https://doi.org/10.1016/j.envres.2024.118490",
+   "summary": "농업 부산물의 마이크로/나노공학 활용을 의생명·환경 응용 관점에서 정리",
    "category": "C"
   },
   {
@@ -3769,6 +4033,17 @@
    "category": "D"
   },
   {
+   "title": "가축분뇨 유래 여과액비와 퇴비차 처리가 브로콜리의 식물생장, 항산화 및 항염증에 미치는 영향",
+   "authors": "레쪈옌린, 심수연, 이준경, 이병오, 황선구",
+   "lab": "황선구",
+   "institution": "상지대학교",
+   "year": 2024,
+   "venue": "Journal of Animal and Environmental Sciences",
+   "url": "https://doi.org/10.11109/JAES.2024.26.1.046",
+   "summary": "가축분뇨 유래 여과액비·퇴비차가 브로콜리 생장과 항산화·항염증에 미치는 영향을 평가",
+   "category": "B"
+  },
+  {
    "title": "경기지역 스마트팜 빅데이터 수집 및 분석",
    "authors": "박남원, 이지영, 이영석, 정현경, 이수연",
    "lab": "원예연구과",
@@ -3800,6 +4075,17 @@
    "url": "https://koreascience.kr/article/JAKO202409832404098.pdf",
    "summary": "슈퍼컴퓨터로 고추 849자원의 약 6.25억 개 SNP를 6.7일 만에 분석했다.",
    "category": "E"
+  },
+  {
+   "title": "다중 센서 탑재 무인항공기 기반 원격탐사 기술을 이용한 고추(Capsicum annuum)의 관수 시스템 평가",
+   "authors": "장규진, 김동욱, 권윤아, 박성권, 천병일, 하경호, 문창근, 김학진",
+   "lab": "김동욱",
+   "institution": "국립공주대학교",
+   "year": 2024,
+   "venue": "생물환경조절학회지",
+   "url": "https://doi.org/10.12791/KSBEC.2024.33.4.322",
+   "summary": "다중 센서 UAV 원격탐사로 고추 관수 시스템의 효과를 평가",
+   "category": "C"
   },
   {
    "title": "딥러닝 기반 감수지 액적 자동 인식 시스템 개발",
@@ -3901,6 +4187,17 @@
    "category": "E"
   },
   {
+   "title": "식물공장 내 대마(Cannabis sativa L.) 유묘 수경 생장에 미치는 광질의 영향",
+   "authors": "허정욱, 이정민, 백정현, 김태현",
+   "lab": "허정욱 과장·스마트팜개발과",
+   "institution": "농촌진흥청",
+   "year": 2024,
+   "venue": "한국환경농학회지",
+   "url": "https://doi.org/10.5338/KJEA.2024.43.26",
+   "summary": "식물공장에서 광질이 대마 유묘의 수경 생장에 미치는 영향을 조사",
+   "category": "E"
+  },
+  {
    "title": "신도시농 문화 확산을 위한 캠퍼스 옥상 수경재배 실증실험",
    "authors": "손용훈, 전창후, 조경진, 장성연, 김도은, 손광렬, 신재욱, 조창건",
    "lab": "전창후·채소학 연구실",
@@ -3945,6 +4242,28 @@
    "category": "F"
   },
   {
+   "title": "인산암모늄 혼합한 가축분뇨 유래 여과액비 공급이 상추의 환경, 생육 및 항산화 성분변화에 미치는 영향",
+   "authors": "레쪈옌린 외, 황선구",
+   "lab": "황선구",
+   "institution": "상지대학교",
+   "year": 2024,
+   "venue": "Journal of Animal and Environmental Sciences",
+   "url": "https://doi.org/10.11109/JAES.2024.26.2.105",
+   "summary": "인산암모늄 혼합 여과액비 공급이 상추 생육과 항산화 성분에 미치는 영향을 분석",
+   "category": "B"
+  },
+  {
+   "title": "자율주행 자동차의 슬라이딩 모드 관측기를 이용하는 외란 재건 기반 되먹임 이득 적응형 경로 추종 제어 알고리즘",
+   "authors": "이광록, 오광석",
+   "lab": "오광석",
+   "institution": "한경국립대학교",
+   "year": 2024,
+   "venue": "한국자동차공학회논문집",
+   "url": "http://journal.ksae.org/_PR/view?aidx=40258&bidx=3630",
+   "summary": "슬라이딩 모드 관측기 기반 외란 재건으로 자율주행 경로 추종 제어를 수행",
+   "category": "B"
+  },
+  {
    "title": "자율주행 트랙터를 위한 비전 센서 융합 기반의 장애물 인식 및 충돌 방지 기술 개발",
    "authors": "황예빈, 윤창호, 김용현, 김학진",
    "lab": "김학진·바이오시스템제어 및 정밀농업 연구실",
@@ -3953,6 +4272,17 @@
    "venue": "한국산학기술학회논문지",
    "url": "http://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11699800",
    "summary": "비전 센서 융합으로 자율주행 트랙터의 장애물 인식과 충돌 방지 기술을 개발했다.",
+   "category": "B"
+  },
+  {
+   "title": "천일염 처리에 따른 아스파라거스 전웅 품종의 맹아 출현에 미치는 영향",
+   "authors": "최승욱 외, 구양규",
+   "lab": "구양규",
+   "institution": "원광대학교",
+   "year": 2024,
+   "venue": "한국원예학회 학술발표요지",
+   "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11790177",
+   "summary": "천일염 처리가 아스파라거스 전웅 품종의 맹아 출현에 미치는 영향을 조사",
    "category": "B"
   },
   {
@@ -3965,6 +4295,17 @@
    "url": "https://doi.org/10.12972/jame.20240004",
    "summary": "크롤러 타입 자주식 땅속 작물 수확기의 횡전도 각도를 평가하는 시뮬레이션 모델을 개발했다.",
    "category": "B"
+  },
+  {
+   "title": "토양개량제로서 가축분연소바닥재의 처리에 의한 퍼레니얼 라이그래스의 생육 특성",
+   "authors": "김영선, 임승재",
+   "lab": "김영선",
+   "institution": "대구대학교",
+   "year": 2024,
+   "venue": "한국환경농학회지",
+   "url": "https://doi.org/10.5338/KJEA.2024.43.07",
+   "summary": "가축분 연소 바닥재를 토양개량제로 처리해 라이그래스 뿌리 생육과 양분 흡수가 향상됨을 확인",
+   "category": "A"
   },
   {
    "title": "한국농업기술진흥원, 스마트팜 국가표준 확산 지원사업 우수사례로 파모스 선정",
@@ -3998,6 +4339,39 @@
    "url": "https://doi.org/10.3390/plants12081665",
    "summary": "야생콩 203자원의 GWAS로 단백질·기름·아미노산 함량 관련 SNP와 후보유전자를 찾았다.",
    "category": "D"
+  },
+  {
+   "title": "Application of amodal segmentation on cucumber segmentation and occlusion recovery",
+   "authors": "Sungjay Kim, Suk-Ju Hong, Jiwon Ryu, Eungchan Kim, Chang-Hyup Lee, Ghiseok Kim",
+   "lab": "김기석·농산가공 및 생체물성공학 연구실",
+   "institution": "서울대학교",
+   "year": 2023,
+   "venue": "Computers and Electronics in Agriculture",
+   "url": "https://doi.org/10.1016/j.compag.2023.107847",
+   "summary": "아모달 세그멘테이션을 오이 분할과 가림 복원에 적용",
+   "category": "C"
+  },
+  {
+   "title": "Artificial Intelligence-Based Fault Diagnosis and Prediction for Smart Farm Information and Communication Technology Equipment",
+   "authors": "Hyeon O. Choe, Meong-Hun Lee",
+   "lab": "이명훈",
+   "institution": "국립순천대학교",
+   "year": 2023,
+   "venue": "Agriculture",
+   "url": "https://doi.org/10.3390/agriculture13112124",
+   "summary": "RNN과 온톨로지로 스마트팜 ICT 장비의 고장 진단·예측 시스템을 구현",
+   "category": "C"
+  },
+  {
+   "title": "Assessing potential European areas of Pierce's disease mediated by insect vectors by using spatial ensemble model",
+   "authors": "Sunhee Yoon, Wang-Hee Lee",
+   "lab": "이왕희",
+   "institution": "충남대학교",
+   "year": 2023,
+   "venue": "Frontiers in Plant Science",
+   "url": "https://doi.org/10.3389/fpls.2023.1209694",
+   "summary": "공간 앙상블 모델로 유럽에서 매개충에 의한 피어스병 발생 가능 지역을 평가",
+   "category": "B"
   },
   {
    "title": "Calibration of food and feed crop models for sweet peppers with Bayesian optimization",
@@ -4198,6 +4572,17 @@
    "category": "E"
   },
   {
+   "title": "국산 밀 병행건조를 위한 순환식 횡류형 곡물건조기 온도별 건조속도 분석",
+   "authors": "신동관, 김훈, 한재웅",
+   "lab": "한재웅",
+   "institution": "국립공주대학교",
+   "year": 2023,
+   "venue": "한국산학기술학회논문지",
+   "url": "https://doi.org/10.5762/KAIS.2023.24.10.75",
+   "summary": "순환식 횡류형 곡물건조기의 온도별 국산 밀 건조속도를 분석",
+   "category": "B"
+  },
+  {
    "title": "그린플러스, UAE 맞춤형 스마트팜 이력 주목",
    "authors": "그린플러스",
    "lab": "스마트온실 설계·제작·시공",
@@ -4242,6 +4627,17 @@
    "category": "E"
   },
   {
+   "title": "비가림하우스와 노지에서 재배된 아스파라거스 수그루 5품종의 생장특성 비교",
+   "authors": "홍주영, 장효정, 서경혜, 안명숙, 이인복, 김호철, 배종향, 구양규",
+   "lab": "구양규",
+   "institution": "원광대학교",
+   "year": 2023,
+   "venue": "한국원예학회 학술발표요지",
+   "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11556142",
+   "summary": "비가림하우스와 노지에서 아스파라거스 수그루 5품종의 생장특성을 비교",
+   "category": "B"
+  },
+  {
    "title": "수확 후 브로콜리의 UV-C 전처리가 저장기간 동안 품질에 미치는 영향",
    "authors": "김나영, 엄석현",
    "lab": "엄석현",
@@ -4261,6 +4657,17 @@
    "venue": "KICT 연구보고서 2023-156",
    "url": "https://www.codil.or.kr/filebank/original/RK/OTKCRK240091/OTKCRK240091.pdf",
    "summary": "스마트 농업시설의 공기질·수질 통합 모니터링·정화 기술과 테스트베드 계획을 개발했다.",
+   "category": "E"
+  },
+  {
+   "title": "스마트팜 혁신밸리 입주 청년농업인의 경영성과 분석",
+   "authors": "심근호, 황금영, 이소영, 엄지범",
+   "lab": "고흥 혁신밸리",
+   "institution": "스마트팜 혁신밸리",
+   "year": 2023,
+   "venue": "현장농수산연구지",
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003166563",
+   "summary": "스마트팜 혁신밸리 입주 청년농업인의 수익성과 경영성과를 분석",
    "category": "E"
   },
   {
@@ -4297,6 +4704,17 @@
    "category": "F"
   },
   {
+   "title": "이동식 크레인의 부품·모듈 단위별 기계적 요인에 따른 위험도 및 사고사례 분석",
+   "authors": "이수민, 유한주, 정한영, 심성보",
+   "lab": "심성보·노외기계설계 및 신뢰성평가 연구실(DROM)",
+   "institution": "경북대학교",
+   "year": 2023,
+   "venue": "2023 한국자동차안전학회 추계학술대회",
+   "url": "https://www.kasa.kr/media/boards/2023/notice/documents/11/6/2023_notice_documents_11_6_18_26_WBAAUW96R0.pdf",
+   "summary": "이동식 크레인의 부품·모듈별 기계적 위험도와 사고사례를 분석",
+   "category": "B"
+  },
+  {
    "title": "지속 가능한 농업을 위한 지능형 로봇 기술",
    "authors": "메타파머스",
    "lab": "AI 수확 로봇·농작업 자동화",
@@ -4306,6 +4724,17 @@
    "url": "http://news.mt.co.kr/mtview.php?no=2023121816045114755",
    "summary": "농작업 자동화 AI 소프트웨어와 수확 로봇 기술로 적정기술학회 우수 논문상을 수상했다.",
    "category": "F"
+  },
+  {
+   "title": "캄보디아의 장립종 쌀의 도정 공정 분석",
+   "authors": "신동관, 김훈, 한재웅",
+   "lab": "한재웅",
+   "institution": "국립공주대학교",
+   "year": 2023,
+   "venue": "한국산학기술학회논문지",
+   "url": "https://doi.org/10.5762/KAIS.2023.24.2.394",
+   "summary": "캄보디아 장립종 쌀의 도정 공정을 분석",
+   "category": "B"
   },
   {
    "title": "크로프트, AI가 작물 상태 관찰해 '온실 자율제어'하는 시스템 개발",
@@ -4407,6 +4836,28 @@
    "category": "D"
   },
   {
+   "title": "Work Efficiency Analysis of Multiple Heterogeneous Robots for Harvesting Crops in Smart Greenhouses",
+   "authors": "Taeyong Choi, Jongwoo Park, Jeong-Jung Kim, Young-Sik Shin, Hyunuk Seo",
+   "lab": "최태용 책임연구원·AI로봇연구본부",
+   "institution": "한국기계연구원(KIMM)",
+   "year": 2022,
+   "venue": "Agronomy",
+   "url": "https://doi.org/10.3390/agronomy12112844",
+   "summary": "스마트온실 작물 수확을 위한 이종 복수 로봇의 작업효율을 분석",
+   "category": "E"
+  },
+  {
+   "title": "농업용 풍속 및 풍향 센서 검정시스템 개발",
+   "authors": "한철우, 백선욱, 권나원, 김영태, 배남진, 강동현",
+   "lab": "한철우",
+   "institution": "한국폴리텍대학",
+   "year": 2022,
+   "venue": "한국통신학회논문지",
+   "url": "https://doi.org/10.7840/kics.2022.47.10.1716",
+   "summary": "농업용 풍속·풍향 센서의 검정시스템을 개발",
+   "category": "B"
+  },
+  {
    "title": "머신러닝 알고리즘을 이용한 온실 딸기 생산량 예측",
    "authors": "김나은, 한희선, 아룰모지엘렌체쟌, 문병은, 최영우, 김현태",
    "lab": "김현태·스마트팜·우주농업연구소장",
@@ -4460,6 +4911,28 @@
    "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002846085",
    "summary": "온실구조기준·품셈 적용 시 유리온실 17%, 비닐온실 14% 공사비 절감 가능성을 보였다.",
    "category": "E"
+  },
+  {
+   "title": "음압방식을 이용한 미세파각 갈색란 검출장치 개발",
+   "authors": "소준휘, 조성용, 황선호, 윤승철, 이승현",
+   "lab": "이승현",
+   "institution": "충남대학교",
+   "year": 2022,
+   "venue": "Journal of Agricultural Machinery Engineering",
+   "url": "http://www.jame.or.kr/wp-content/uploads/2025/08/JAME-02-08.pdf",
+   "summary": "음압 방식을 이용한 갈색란 미세파각 검출 장치를 개발",
+   "category": "B"
+  },
+  {
+   "title": "이탈리안라이그라스 종자의 물리적 특성 연구",
+   "authors": "신동관, 김웅, 한재웅",
+   "lab": "김웅",
+   "institution": "국립공주대학교",
+   "year": 2022,
+   "venue": "한국산학기술학회논문지",
+   "url": "https://doi.org/10.5762/KAIS.2022.23.12.459",
+   "summary": "이탈리안라이그라스 종자의 물리적 특성을 측정·분석",
+   "category": "B"
   },
   {
    "title": "인공광 이용 식물공장형육묘시스템 내 광도에 따른 오이 품종별 접목묘 생장 평가",
