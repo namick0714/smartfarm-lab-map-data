@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "updated_at": "2026-12-19",
  "note": "좌표는 지역(시/군/구) 중심 좌표 기준 근사 위치입니다.",
  "categories": {
@@ -2990,8 +2990,8 @@
  "news": [
   {
    "date": "2026-12-19",
-   "title": "앱 개편: 연구·지도·뉴스 3탭, 논문 132편과 기회 공고 22건 수록",
-   "body": "하단 탭이 연구/지도/뉴스로 바뀌었어요. 지도 상단에서 분류·지역 필터를 고르고, 지도 아래 '목록으로 보기'로 전체 목록을 볼 수 있습니다. 연구 탭에는 리스트업된 연구실·기관·기업의 최근 5개년 논문 132편을, 뉴스 탭 안 '기회'에는 채용·인턴·대학원생 모집 등 현재 공고 22건을 실었어요. 논문과 공고는 계속 조사해 서버 데이터로 누적 업데이트됩니다.",
+   "title": "앱 개편: 연구·지도·뉴스 3탭, 논문 132편과 기회 공고 34건 수록",
+   "body": "하단 탭이 연구/지도/뉴스로 바뀌었어요. 지도 상단에서 분류·지역 필터를 고르고, 지도 아래 '목록으로 보기'로 전체 목록을 볼 수 있습니다. 연구 탭에는 리스트업된 연구실·기관·기업의 최근 5개년 논문 132편을, 뉴스 탭 안 '기회'에는 채용·인턴·학부연구생·대학원생 모집 등 현재 공고 34건을 실었어요. 뉴스 탭 왼쪽 상단 새로고침 버튼을 누르면 즉시 조사·업로드를 요청할 수 있고, 자동 업데이트는 매주 월·수·금 오후 6시에 이뤄집니다.",
    "url": ""
   },
   {
@@ -4671,6 +4671,114 @@
    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007122",
    "summary": "스마트팜 전문인력 육성 교육 15명 내외 선발, 실습교육 확대 운영",
    "posted_date": "2026-12-17"
+  },
+  {
+   "title": "경북대학교 DROM Lab 대학원생(석·박사과정) 상시 모집",
+   "org": "경북대학교 스마트생물산업기계공학과 노외기계설계 및 신뢰성평가 연구실(DROM Lab, 심성보 교수)",
+   "type": "대학원생",
+   "deadline": "상시",
+   "url": "https://drom.knu.ac.kr/ko_3_lab.html",
+   "summary": "노외기계·유체기계·AI 융합(정밀방제·스마트팜 자동화 등) 연구 대학원생·학부연구생 상시 모집 안내",
+   "posted_date": ""
+  },
+  {
+   "title": "경북대학교 DROM Lab 학부연구생(인턴·연구원) 상시 모집",
+   "org": "경북대학교 스마트생물산업기계공학과 노외기계설계 및 신뢰성평가 연구실(DROM Lab, 심성보 교수)",
+   "type": "학부연구생",
+   "deadline": "상시",
+   "url": "https://drom.knu.ac.kr/ko_3_lab.html",
+   "summary": "노외기계·유체기계·AI 융합 연구에 관심 있는 학부연구생(인턴·연구원) 상시 모집 안내",
+   "posted_date": ""
+  },
+  {
+   "title": "경희대학교 스마트팜과학과 김종민 연구실 대학원생 모집",
+   "org": "경희대학교(국제) 스마트팜과학과 김종민 연구실",
+   "type": "대학원생",
+   "deadline": "상시",
+   "url": "https://phdkim.net:443/professor/10540/info",
+   "summary": "식물 구조·생리·원격탐사 연구, 김박사넷에 대학원생·박사후연구원·학부생인턴 모집 중으로 표시, 학비 전액·생활비·BK21 지원 안내",
+   "posted_date": ""
+  },
+  {
+   "title": "경희대학교 스마트팜과학과 김종민 연구실 학부생 인턴 모집",
+   "org": "경희대학교(국제) 스마트팜과학과 김종민 연구실",
+   "type": "학부연구생",
+   "deadline": "상시",
+   "url": "https://phdkim.net:443/professor/10540/info",
+   "summary": "식물 구조·생리·원격탐사 연구실 학부생인턴 모집 중으로 표시, 이메일 문의 안내",
+   "posted_date": ""
+  },
+  {
+   "title": "연암대학교 2027학년도 전문기술석사과정(스마트원예) 신입생 모집",
+   "org": "연암대학교 차세대농업기술대학원",
+   "type": "대학원생",
+   "deadline": "2027-01-06",
+   "url": "https://www.joongdo.co.kr/web/view.php?key=20261201010000144",
+   "summary": "스마트원예 전문기술석사과정 10명(스마트축산 포함 총 20명), 2026-12-03~2027-01-06 접수, 관련 분야 경력 2년 이상, 등록금 50% 장학금",
+   "posted_date": "2026-12-01"
+  },
+  {
+   "title": "경상국립대학교 스마트미래농업대학원 2027학년도 전기(추가) 신입생 모집",
+   "org": "경상국립대학교 스마트미래농업대학원",
+   "type": "대학원생",
+   "deadline": "2027-01-08",
+   "url": "https://www.instagram.com/p/Dg_uDZAH4mX/",
+   "summary": "스마트농업시스템공학과 야간 석사과정 4명 추가 모집, 서류 제출 2027-01-04~01-08, 학부 전공 무관",
+   "posted_date": "2026-12-16"
+  },
+  {
+   "title": "전남대학교 2027학년도 1학기 학·석사학위연계과정 및 학·석박사학위통합연계과정자 모집",
+   "org": "전남대학교",
+   "type": "프로그램",
+   "deadline": "2027-01-15",
+   "url": "https://agrochem.jnu.ac.kr/agrochem/5247/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYWdyb2NoZW0lMkY1NTUlMkYxMDYzMDA0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+   "summary": "지원서 접수 2027-01-04~01-15, 연계과정자 선발 시 학부연구생지원 장학금 신청 가능",
+   "posted_date": "2026-12-07"
+  },
+  {
+   "title": "아이오크롭스 농업 로봇 기구설계 엔지니어 채용",
+   "org": "아이오크롭스(ioCrops)",
+   "type": "채용",
+   "deadline": "2027-01-26",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445275?Oem_Code=C1&logpath=1&stext=%EB%B9%8C%EB%94%A9%EA%B8%B0%EA%B3%84%EC%8B%A4&listno=9&sc=630&traceId=096571bd17a0f23f8e87360daac7beed",
+   "summary": "서울 서초구 정규직, 농업 로봇 기구설계 경력 1년 이상",
+   "posted_date": "2026-11-27"
+  },
+  {
+   "title": "아시아종묘 품질관리센터 발아팀 직원채용",
+   "org": "아시아종묘",
+   "type": "채용",
+   "deadline": "2027-01-15",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50383697",
+   "summary": "전남 영암 품질관리센터 발아검정·온실하우스 관리, 경력무관 정규직(채용 시 마감)",
+   "posted_date": "2026-11-17"
+  },
+  {
+   "title": "아시아종묘 품질관리센터 제품포장팀 직원채용",
+   "org": "아시아종묘",
+   "type": "채용",
+   "deadline": "2027-02-10",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50543909?rPageCode=SL&logpath=21&sn=6&sc=611&positionId=0SHKAZHZMTTZZ",
+   "summary": "전남 영암 품질관리센터 제품포장팀, 신입·경력 정규직",
+   "posted_date": "2026-12-15"
+  },
+  {
+   "title": "[긴트] 임베디드SW(신입~4년) 채용",
+   "org": "긴트(GINT)",
+   "type": "채용",
+   "deadline": "2026-12-27",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687378",
+   "summary": "경기 성남 판교, 트랙터·차량 ECU 임베디드 SW 및 자율주행 모듈 연동, 신입·경력 4년 이하 정규직",
+   "posted_date": "2026-11-27"
+  },
+  {
+   "title": "[긴트] 전장·회로 설계/제작 신입 채용(산업기능요원 가능)",
+   "org": "긴트(GINT)",
+   "type": "채용",
+   "deadline": "2027-01-15",
+   "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50376128?sc=621",
+   "summary": "경기 성남 판교, 전장·회로 설계/제작 신입 1명 정규직·병역특례(산업기능요원) 가능",
+   "posted_date": "2026-11-16"
   }
  ]
 }
